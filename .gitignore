@@ -1,0 +1,48 @@
+# Personal reference material: stays on this computer, never in Git
+miqyas-current-schedule.md
+
+# Dependencies
+node_modules/
+
+# Expo / React Native
+.expo/
+dist/
+web-build/
+*.apk
+*.aab
+
+# Android build output (generated)
+.gradle/
+**/android/build/
+**/android/app/build/
+**/android/.cxx/
+local.properties
+
+# Signing keys and secrets
+*.jks
+*.keystore
+*.p12
+*.pem
+.env
+.env.*
+
+# Logs
+*.log
+
+# OS and Windows copy leftovers
+.DS_Store
+Thumbs.db
+desktop.ini
+*:Zone.Identifier
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# Internal project materials stay local
+miqyas-full-roadmap.md
+miqyas-decisions.md
+smart-life-app-vision.svg
+miqyas-current-schedule.md
+docs/android-dev-setup.md
+temp-android-build-check/
+scripts/
